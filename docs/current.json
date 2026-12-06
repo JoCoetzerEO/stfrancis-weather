@@ -4,37 +4,37 @@
     "version": ""
   },
   "weatherCondition": {
-    "iconBaseUri": "https://maps.gstatic.com/weather/v1/partly_clear",
+    "iconBaseUri": "https://maps.gstatic.com/weather/v1/mostly_sunny",
     "description": {
-      "text": "Partly cloudy",
+      "text": "Mostly sunny",
       "languageCode": "en"
     },
-    "type": "PARTLY_CLOUDY"
+    "type": "MOSTLY_CLEAR"
   },
   "temperature": {
     "unit": "CELSIUS",
-    "degrees": 16.2
+    "degrees": 22.7
   },
   "feelsLikeTemperature": {
     "unit": "CELSIUS",
-    "degrees": 15.6
+    "degrees": 24.7
   },
   "dewPoint": {
     "unit": "CELSIUS",
-    "degrees": 12
+    "degrees": 12.7
   },
   "heatIndex": {
     "unit": "CELSIUS",
-    "degrees": 16.2
+    "degrees": 24.7
   },
   "windChill": {
     "unit": "CELSIUS",
-    "degrees": 15.6
+    "degrees": 22.7
   },
   "precipitation": {
     "probability": {
       "type": "RAIN",
-      "percent": 3
+      "percent": 0
     },
     "snowQpf": {
       "unit": "MILLIMETERS",
@@ -46,20 +46,20 @@
     }
   },
   "airPressure": {
-    "meanSeaLevelMillibars": 1020.35
+    "meanSeaLevelMillibars": 1019.07
   },
   "wind": {
     "direction": {
-      "cardinal": "WEST_NORTHWEST",
-      "degrees": 290
+      "cardinal": "SOUTH_SOUTHWEST",
+      "degrees": 195
     },
     "speed": {
       "unit": "KILOMETERS_PER_HOUR",
-      "value": 14
+      "value": 16
     },
     "gust": {
       "unit": "KILOMETERS_PER_HOUR",
-      "value": 16
+      "value": 19
     }
   },
   "visibility": {
@@ -69,15 +69,15 @@
   "currentConditionsHistory": {
     "temperatureChange": {
       "unit": "CELSIUS",
-      "degrees": -0.5
+      "degrees": 4.6
     },
     "maxTemperature": {
       "unit": "CELSIUS",
-      "degrees": 20.4
+      "degrees": 21.9
     },
     "minTemperature": {
       "unit": "CELSIUS",
-      "degrees": 16.5
+      "degrees": 15.6
     },
     "snowQpf": {
       "unit": "MILLIMETERS",
@@ -85,13 +85,13 @@
     },
     "qpf": {
       "unit": "MILLIMETERS",
-      "quantity": 3.02
+      "quantity": 1.31
     }
   },
-  "currentTime": "2026-12-06T01:24:47.436089050Z",
-  "isDaytime": false,
-  "relativeHumidity": 75,
-  "uvIndex": 0,
+  "currentTime": "2026-12-06T09:46:25.090524598Z",
+  "isDaytime": true,
+  "relativeHumidity": 53,
+  "uvIndex": 9,
   "thunderstormProbability": 0,
-  "cloudCover": 50
+  "cloudCover": 21
 }
