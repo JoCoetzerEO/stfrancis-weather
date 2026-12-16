@@ -4,32 +4,32 @@
     "version": ""
   },
   "weatherCondition": {
-    "iconBaseUri": "https://maps.gstatic.com/weather/v1/sunny",
+    "iconBaseUri": "https://maps.gstatic.com/weather/v1/mostly_clear",
     "description": {
-      "text": "Sunny",
+      "text": "Clear with periodic clouds",
       "languageCode": "en"
     },
-    "type": "CLEAR"
+    "type": "MOSTLY_CLEAR"
   },
   "temperature": {
     "unit": "CELSIUS",
-    "degrees": 20.7
+    "degrees": 20
   },
   "feelsLikeTemperature": {
     "unit": "CELSIUS",
-    "degrees": 24.4
+    "degrees": 24.2
   },
   "dewPoint": {
     "unit": "CELSIUS",
-    "degrees": 14.8
+    "degrees": 17.3
   },
   "heatIndex": {
     "unit": "CELSIUS",
-    "degrees": 24.4
+    "degrees": 24.2
   },
   "windChill": {
     "unit": "CELSIUS",
-    "degrees": 20.7
+    "degrees": 20
   },
   "precipitation": {
     "probability": {
@@ -46,20 +46,20 @@
     }
   },
   "airPressure": {
-    "meanSeaLevelMillibars": 1012.48
+    "meanSeaLevelMillibars": 1013.82
   },
   "wind": {
     "direction": {
-      "cardinal": "NORTHEAST",
-      "degrees": 48
+      "cardinal": "WEST_SOUTHWEST",
+      "degrees": 257
     },
     "speed": {
       "unit": "KILOMETERS_PER_HOUR",
-      "value": 10
+      "value": 14
     },
     "gust": {
       "unit": "KILOMETERS_PER_HOUR",
-      "value": 11
+      "value": 17
     }
   },
   "visibility": {
@@ -69,11 +69,11 @@
   "currentConditionsHistory": {
     "temperatureChange": {
       "unit": "CELSIUS",
-      "degrees": 2.3
+      "degrees": 2.6
     },
     "maxTemperature": {
       "unit": "CELSIUS",
-      "degrees": 21.8
+      "degrees": 25.2
     },
     "minTemperature": {
       "unit": "CELSIUS",
@@ -88,10 +88,10 @@
       "quantity": 0
     }
   },
-  "currentTime": "2026-12-15T05:59:40.974723925Z",
-  "isDaytime": true,
-  "relativeHumidity": 68,
-  "uvIndex": 1,
+  "currentTime": "2026-12-16T02:08:41.717703911Z",
+  "isDaytime": false,
+  "relativeHumidity": 84,
+  "uvIndex": 0,
   "thunderstormProbability": 0,
-  "cloudCover": 7
+  "cloudCover": 15
 }
