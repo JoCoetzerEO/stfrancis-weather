@@ -4,7 +4,7 @@
     "version": ""
   },
   "weatherCondition": {
-    "iconBaseUri": "https://maps.gstatic.com/weather/v1/mostly_cloudy",
+    "iconBaseUri": "https://maps.gstatic.com/weather/v1/mostly_cloudy_night",
     "description": {
       "text": "Mostly cloudy",
       "languageCode": "en"
@@ -13,28 +13,28 @@
   },
   "temperature": {
     "unit": "CELSIUS",
-    "degrees": 24.3
+    "degrees": 22.7
   },
   "feelsLikeTemperature": {
     "unit": "CELSIUS",
-    "degrees": 26.1
+    "degrees": 24.9
   },
   "dewPoint": {
     "unit": "CELSIUS",
-    "degrees": 20.1
+    "degrees": 19.9
   },
   "heatIndex": {
     "unit": "CELSIUS",
-    "degrees": 26.1
+    "degrees": 24.9
   },
   "windChill": {
     "unit": "CELSIUS",
-    "degrees": 24.3
+    "degrees": 22.7
   },
   "precipitation": {
     "probability": {
-      "type": "RAIN",
-      "percent": 10
+      "type": "NONE",
+      "percent": 1
     },
     "snowQpf": {
       "unit": "MILLIMETERS",
@@ -46,20 +46,20 @@
     }
   },
   "airPressure": {
-    "meanSeaLevelMillibars": 1011.01
+    "meanSeaLevelMillibars": 1013.64
   },
   "wind": {
     "direction": {
-      "cardinal": "SOUTH",
-      "degrees": 169
+      "cardinal": "EAST_SOUTHEAST",
+      "degrees": 124
     },
     "speed": {
       "unit": "KILOMETERS_PER_HOUR",
-      "value": 16
+      "value": 13
     },
     "gust": {
       "unit": "KILOMETERS_PER_HOUR",
-      "value": 22
+      "value": 17
     }
   },
   "visibility": {
@@ -69,11 +69,11 @@
   "currentConditionsHistory": {
     "temperatureChange": {
       "unit": "CELSIUS",
-      "degrees": -0.7
+      "degrees": 0.5
     },
     "maxTemperature": {
       "unit": "CELSIUS",
-      "degrees": 25
+      "degrees": 24.8
     },
     "minTemperature": {
       "unit": "CELSIUS",
@@ -88,10 +88,10 @@
       "quantity": 1.25
     }
   },
-  "currentTime": "2026-12-18T13:33:49.231766670Z",
-  "isDaytime": true,
-  "relativeHumidity": 77,
-  "uvIndex": 2,
+  "currentTime": "2026-12-18T18:34:04.715250866Z",
+  "isDaytime": false,
+  "relativeHumidity": 84,
+  "uvIndex": 0,
   "thunderstormProbability": 0,
   "cloudCover": 87
 }
