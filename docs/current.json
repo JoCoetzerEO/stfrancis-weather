@@ -4,16 +4,16 @@
     "version": ""
   },
   "weatherCondition": {
-    "iconBaseUri": "https://maps.gstatic.com/weather/v1/clear",
+    "iconBaseUri": "https://maps.gstatic.com/weather/v1/mostly_cloudy",
     "description": {
-      "text": "Clear",
+      "text": "Mostly cloudy",
       "languageCode": "en"
     },
-    "type": "CLEAR"
+    "type": "MOSTLY_CLOUDY"
   },
   "temperature": {
     "unit": "CELSIUS",
-    "degrees": 20.8
+    "degrees": 20.9
   },
   "feelsLikeTemperature": {
     "unit": "CELSIUS",
@@ -21,7 +21,7 @@
   },
   "dewPoint": {
     "unit": "CELSIUS",
-    "degrees": 19
+    "degrees": 19.1
   },
   "heatIndex": {
     "unit": "CELSIUS",
@@ -29,12 +29,12 @@
   },
   "windChill": {
     "unit": "CELSIUS",
-    "degrees": 20.8
+    "degrees": 20.9
   },
   "precipitation": {
     "probability": {
       "type": "RAIN",
-      "percent": 0
+      "percent": 10
     },
     "snowQpf": {
       "unit": "MILLIMETERS",
@@ -46,20 +46,20 @@
     }
   },
   "airPressure": {
-    "meanSeaLevelMillibars": 1011.44
+    "meanSeaLevelMillibars": 1010.93
   },
   "wind": {
     "direction": {
-      "cardinal": "SOUTH",
-      "degrees": 173
+      "cardinal": "WEST_SOUTHWEST",
+      "degrees": 245
     },
     "speed": {
       "unit": "KILOMETERS_PER_HOUR",
-      "value": 5
+      "value": 11
     },
     "gust": {
       "unit": "KILOMETERS_PER_HOUR",
-      "value": 4
+      "value": 12
     }
   },
   "visibility": {
@@ -69,7 +69,7 @@
   "currentConditionsHistory": {
     "temperatureChange": {
       "unit": "CELSIUS",
-      "degrees": 0.8
+      "degrees": 2.6
     },
     "maxTemperature": {
       "unit": "CELSIUS",
@@ -88,10 +88,10 @@
       "quantity": 0
     }
   },
-  "currentTime": "2026-12-30T22:38:03.818535879Z",
-  "isDaytime": false,
+  "currentTime": "2026-12-31T03:20:24.195887462Z",
+  "isDaytime": true,
   "relativeHumidity": 89,
   "uvIndex": 0,
   "thunderstormProbability": 0,
-  "cloudCover": 1
+  "cloudCover": 84
 }
